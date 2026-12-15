@@ -111,12 +111,6 @@ Framework internals
 
 <br/>
 
-<p align="center">
-  <sub>BUILT WITH CURIOSITY. REFINED THROUGH CODE.</sub>
-</p>
-
-<br/>
-
 <div align="center">
   <img src="./assets/divider-horizon.svg" width="100%" alt=""/>
 </div>
