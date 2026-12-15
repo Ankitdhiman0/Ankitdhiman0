@@ -228,9 +228,6 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api?username=Ankitdhiman0&show_icons=true&hide_border=true&hide_title=true&include_all_commits=true&count_private=true&bg_color=09090B&title_color=F5F3EE&text_color=9B968C&icon_color=C8A96A" width="100%" alt="GitHub Statistics"/>
-    </td>
-    <td width="50%" align="center" valign="middle">
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankitdhiman0&layout=compact&hide_border=true&hide_title=true&langs_count=5&bg_color=09090B&title_color=F5F3EE&text_color=9B968C" width="100%" alt="Most Used Languages"/>
     </td>
   </tr>
