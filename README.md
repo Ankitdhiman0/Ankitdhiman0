@@ -229,17 +229,10 @@
 
 <br/>
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankitdhiman0&layout=compact&hide_border=true&hide_title=true&langs_count=5&bg_color=09090B&title_color=F5F3EE&text_color=9B968C" width="100%" alt="Most Used Languages"/>
-    </td>
-  </tr>
-</table>
-
 <br/>
 
 <div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankitdhiman0&layout=compact&hide_border=true&hide_title=true&langs_count=5&bg_color=09090B&title_color=F5F3EE&text_color=9B968C" width="100%" alt="Most Used Languages"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ankitdhiman0&theme=transparent&hide_border=true&background=09090B&ring=C8A96A&fire=C8A96A&currStreakLabel=F5F3EE&sideLabels=9B968C&dates=77716A&currStreakNum=F5F3EE&sideNums=F5F3EE" width="65%" alt="Contribution Streak"/>
 </div>
 
