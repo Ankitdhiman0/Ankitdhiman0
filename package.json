@@ -1,0 +1,21 @@
+{
+  "name": "ankitdhiman0",
+  "version": "1.0.0",
+  "description": "<div align=\"center\">   <img src=\"./assets/hero-monolith.svg\" width=\"100%\" alt=\"Ankit Dhiman — Full Stack Developer\"/> </div>",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ankitdhiman0/Ankitdhiman0.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Ankitdhiman0/Ankitdhiman0/issues"
+  },
+  "homepage": "https://github.com/Ankitdhiman0/Ankitdhiman0#readme"
+}
