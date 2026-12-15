@@ -25,15 +25,15 @@
 <br/>
 
 <h2 align="center">SELECTED WORKS</h2>
-<p align="center"><sub>THINGS I'VE BUILT, IDEAS I'VE BROUGHT TO LIFE.</sub></p>
+<p align="center"><sub>ENGINEERING IDEAS INTO DIGITAL PRODUCTS.</sub></p>
 
 <br/>
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <sub>01 &nbsp; / &nbsp; AI IMAGE ENHANCEMENT</sub>
-      <h3>NeuralPix ↗</h3>
+      <sub>01 / AI IMAGE ENHANCEMENT</sub>
+      <h3>NeuralPix</h3>
       An image enhancement platform with an AI-powered upscaling workflow.
 
       <br/><br/>
@@ -47,8 +47,8 @@
       <sub>REACT · NODE.JS · MONGODB · CLOUDFLARE</sub>
     </td>
     <td width="50%" valign="top">
-      <sub>02 &nbsp; / &nbsp; E-COMMERCE</sub>
-      <h3>ShopEase ↗</h3>
+      <sub>02 / E-COMMERCE</sub>
+      <h3>ShopEase</h3>
       A full-stack shopping platform with account verification and product management.
 
       <br/><br/>
@@ -66,8 +66,8 @@
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <sub>03 &nbsp; / &nbsp; DEVICE COMPARISON</sub>
-      <h3>Device Compare ↗</h3>
+      <sub>03 / DEVICE COMPARISON</sub>
+      <h3>Device Compare</h3>
       A comparison platform for exploring smartphone and laptop specifications side by side.
 
       <br/><br/>
@@ -163,56 +163,54 @@
 
 <br/>
 
-<div align="center">
-  <table width="100%">
-    <tr>
-      <td align="center" width="33%">
-        <strong>01</strong>
-        <br/><br/>
-        React Ecosystem
-        <br/>
-        <sub>Advanced Patterns</sub>
-      </td>
-      <td align="center" width="33%">
-        <strong>02</strong>
-        <br/><br/>
-        Infrastructure
-        <br/>
-        <sub>Docker & Linux</sub>
-      </td>
-      <td align="center" width="33%">
-        <strong>03</strong>
-        <br/><br/>
-        System Design
-        <br/>
-        <sub>Software Architecture</sub>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <strong>04</strong>
-        <br/><br/>
-        Creative Development
-        <br/>
-        <sub>GSAP & Three.js</sub>
-      </td>
-      <td align="center">
-        <strong>05</strong>
-        <br/><br/>
-        Backend Engineering
-        <br/>
-        <sub>Node.js Internals</sub>
-      </td>
-      <td align="center">
-        <strong>06</strong>
-        <br/><br/>
-        Application Design
-        <br/>
-        <sub>Architecture & Patterns</sub>
-      </td>
-    </tr>
-  </table>
-</div>
+<table width="100%">
+  <tr>
+    <td align="center" width="33%">
+      <strong>01</strong>
+      <br/><br/>
+      React Ecosystem
+      <br/>
+      <sub>Advanced Patterns</sub>
+    </td>
+    <td align="center" width="33%">
+      <strong>02</strong>
+      <br/><br/>
+      Infrastructure
+      <br/>
+      <sub>Docker & Linux</sub>
+    </td>
+    <td align="center" width="33%">
+      <strong>03</strong>
+      <br/><br/>
+      System Design
+      <br/>
+      <sub>Software Architecture</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>04</strong>
+      <br/><br/>
+      Creative Development
+      <br/>
+      <sub>GSAP & Three.js</sub>
+    </td>
+    <td align="center">
+      <strong>05</strong>
+      <br/><br/>
+      Backend Engineering
+      <br/>
+      <sub>Node.js Internals</sub>
+    </td>
+    <td align="center">
+      <strong>06</strong>
+      <br/><br/>
+      Application Design
+      <br/>
+      <sub>Architecture & Patterns</sub>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -223,31 +221,36 @@
 <br/>
 
 <h2 align="center">GITHUB ACTIVITY</h2>
-<p align="center"><sub>CONSISTENCY OVER INTENSITY.</sub></p>
+<p align="center"><sub>CODE · CONTRIBUTIONS · CONSISTENCY.</sub></p>
+
+<br/>
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <img src="https://github-readme-stats.vercel.app/api?username=Ankitdhiman0&show_icons=true&hide_border=true&hide_title=true&include_all_commits=true&count_private=true&bg_color=09090B&title_color=F5F3EE&text_color=9B968C&icon_color=C8A96A" width="100%" alt="GitHub Statistics"/>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankitdhiman0&layout=compact&hide_border=true&hide_title=true&langs_count=5&bg_color=09090B&title_color=F5F3EE&text_color=9B968C" width="100%" alt="Most Used Languages"/>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/activity-cadence.svg" width="100%" alt="Contribution Cadence"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ankitdhiman0&show_icons=true&hide_border=true&bg_color=09090B&title_color=F5F3EE&text_color=9B968C&icon_color=C8A96A" width="100%" alt="GitHub Statistics"/>
-  <br/><br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankitdhiman0&layout=compact&hide_border=true&bg_color=09090B&title_color=F5F3EE&text_color=9B968C" width="70%" alt="Most Used Languages"/>
-  <br/><br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ankitdhiman0&theme=transparent&hide_border=true&ring=C8A96A&fire=F5F3EE&currStreakLabel=9B968C&sideLabels=9B968C&dates=9B968C" width="80%" alt="Contribution Streak"/>
-  <br/><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ankitdhiman0&bg_color=09090B&color=9B968C&line=C8A96A&point=F5F3EE&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ankitdhiman0&theme=transparent&hide_border=true&background=09090B&ring=C8A96A&fire=C8A96A&currStreakLabel=F5F3EE&sideLabels=9B968C&dates=77716A&currStreakNum=F5F3EE&sideNums=F5F3EE" width="65%" alt="Contribution Streak"/>
 </div>
 
 <br/>
 
 <div align="center">
   <img src="./assets/divider-horizon.svg" width="100%" alt=""/>
-  <br/><br/>
+</div>
+
+<br/>
+
+<div align="center">
   <img src="./assets/signature-footer.svg" width="100%" alt="Building · Learning · Shipping — Ankit Dhiman"/>
   <br/><br/>
   <a href="https://ankitt.is-a.dev"><strong>ankitt.is-a.dev</strong></a>
