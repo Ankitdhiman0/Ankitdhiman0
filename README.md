@@ -25,123 +25,91 @@
 <br/>
 
 <h2 align="center">SELECTED WORKS</h2>
-<p align="center">
-  <sub>06 PROJECTS / IDEAS · ENGINEERING · EXECUTION</sub>
-</p>
-
+<p align="center"><sub>01—05 / THINGS I'VE BUILT & EXPERIMENTED WITH.</sub></p>
 <br/>
-
 <table width="100%">
-  <tr>
-    <td colspan="2" valign="top">
-      <sub>01 / AI · IMAGE PROCESSING · FULL STACK</sub>
-      <h2>NeuralPix</h2>
-      An AI-powered image enhancement platform built around an image upload, processing and delivery workflow.
-
-      <br/><br/>
-      <strong>KEY FEATURES</strong>
-      <ul>
-        <li>2× and 4× image upscaling</li>
-        <li>Cloudflare Workers-powered processing</li>
-        <li>Cloudinary image storage and management</li>
-        <li>Authentication and usage limits</li>
-      </ul>
-      <sub>REACT · VITE · NODE.JS · EXPRESS · MONGODB · CLOUDINARY · CLOUDFLARE</sub>
-      <br/><br/>
-      <a href="https://neuralpix.netlify.app/">LIVE PROJECT ↗</a>
-    </td>
-
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub>02 / E-COMMERCE</sub>
-      <h3>ShopEase</h3>
-      A full-stack shopping platform with user authentication and product management.
-
-      <br/><br/>
-      <strong>FEATURES</strong>
-      <ul>
-        <li>JWT authentication</li>
-        <li>OTP verification</li>
-        <li>Persistent cart and wishlist</li>
-        <li>Role-based access control</li>
-        <li>Product management</li>
-      </ul>
-      <sub>REACT · EXPRESS · MONGODB · TAILWIND</sub>
-    </td>
-    <td width="50%" valign="top">
-      <sub>03 / DEVICE DISCOVERY</sub>
-      <h3>Device Compare</h3>
-      A platform for exploring and comparing smartphone and laptop specifications.
-
-      <br/><br/>
-      <strong>FEATURES</strong>
-      <ul>
-        <li>Instant device search</li>
-        <li>Side-by-side comparison</li>
-        <li>Detailed specifications</li>
-        <li>Responsive interface</li>
-      </ul>
-      <sub>REACT · NODE.JS · MONGODB · TAILWIND</sub>
-    </td>
-
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub>04 / PERSONAL BRAND · WEB DESIGN</sub>
-      <h3>Developer Portfolio</h3>
-      A personal portfolio showcasing my development work through an interactive, motion-focused interface.
-
-      <br/><br/>
-      <strong>FEATURES</strong>
-      <ul>
-        <li>GSAP-powered animations</li>
-        <li>Smooth scrolling and transitions</li>
-        <li>Custom cursor interactions</li>
-        <li>Responsive project showcase</li>
-      </ul>
-      <sub>REACT · GSAP · TAILWIND · LENIS · FIGMA</sub>
-      <br/><br/>
-      <a href="https://ankitt.is-a.dev/">VISIT PORTFOLIO ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <sub>05 / DEVELOPER TOOLING</sub>
-      <h3>GitHub Profile Design Studio</h3>
-      A browser-based tool for designing and generating customized GitHub profile READMEs.
-
-      <br/><br/>
-      <strong>FEATURES</strong>
-      <ul>
-        <li>Live README preview</li>
-        <li>Markdown generation</li>
-        <li>Custom SVG generators</li>
-        <li>Multiple themes and animation profiles</li>
-      </ul>
-      <sub>REACT 19 · TYPESCRIPT · VITE · TAILWIND CSS 4 · MOTION</sub>
-    </td>
-
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <sub>06 / NODE.JS · SYSTEM ENGINEERING</sub>
-      <h3>OQTRA</h3>
-      An experimental Node.js project exploring the fundamentals of building a lightweight HTTP framework from scratch.
-
-      <br/><br/>
-      <strong>PROJECT DIRECTION</strong>
-      <ul>
-        <li>Custom HTTP server architecture</li>
-        <li>Exploring Node.js core modules</li>
-        <li>Building routing and request handling</li>
-        <li>Understanding framework internals</li>
-      </ul>
-      <sub>NODE.JS · JAVASCRIPT · HTTP · FS · CRYPTO</sub>
-      <br/><br/>
-      <sub>STATUS: IN DEVELOPMENT</sub>
-    </td>
-
-  </tr>
+<tr>
+<td width="50%" valign="top">
+<sub>01 / AI · IMAGE PROCESSING</sub>
+<h3>NeuralPix ↗</h3>
+An AI-powered image enhancement platform with an automated image processing workflow.
+<br/><br/>
+<strong>WHAT IT DOES</strong><br/>
+2× / 4× image upscaling<br/>
+Cloudflare Workers processing<br/>
+Cloudinary image management<br/>
+Authentication and usage limits
+<br/><br/>
+<sub>REACT · NODE.JS · EXPRESS · MONGODB · CLOUDFLARE</sub>
+<br/><br/>
+<a href="https://neuralpix.netlify.app/">EXPLORE PROJECT ↗</a>
+</td>
+<td width="50%" valign="top">
+<sub>02 / E-COMMERCE · FULL STACK</sub>
+<h3>ShopEase</h3>
+A full-stack shopping platform focused on secure accounts and product management.
+<br/><br/>
+<strong>WHAT IT DOES</strong><br/>
+JWT authentication<br/>
+OTP verification<br/>
+Persistent cart and wishlist<br/>
+Role-based access control<br/>
+Product management
+<br/><br/>
+<sub>REACT · EXPRESS · MONGODB · TAILWIND</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub>03 / DEVICE DISCOVERY</sub>
+<h3>Device Compare</h3>
+A platform for exploring and comparing smartphone and laptop specifications.
+<br/><br/>
+<strong>WHAT IT DOES</strong><br/>
+Instant device search<br/>
+Side-by-side comparisons<br/>
+Detailed specifications<br/>
+Responsive interface
+<br/><br/>
+<sub>REACT · NODE.JS · MONGODB · TAILWIND</sub>
+</td>
+<td width="50%" valign="top">
+<sub>04 / PERSONAL · WEB EXPERIENCE</sub>
+<h3>Developer Portfolio</h3>
+A personal website showcasing my projects, skills and approach to web development.
+<br/><br/>
+<strong>WHAT IT DOES</strong><br/>
+GSAP-powered animations<br/>
+Smooth scrolling<br/>
+Custom cursor interactions<br/>
+Responsive layouts<br/>
+Interactive navigation
+<br/><br/>
+<sub>REACT · GSAP · LENIS · TAILWIND · FIGMA</sub>
+<br/><br/>
+<a href="https://ankitt.is-a.dev/">VISIT WEBSITE ↗</a>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<sub>05 / NODE.JS · SYSTEM ENGINEERING</sub>
+<h3>OQTRA</h3>
+An experimental project to build a lightweight HTTP framework from scratch using native Node.js capabilities.
+<br/><br/>
+<strong>EXPLORING</strong><br/>
+Custom HTTP server architecture<br/>
+Routing and request handling<br/>
+Node.js core modules<br/>
+Framework internals
+<br/><br/>
+<sub>NODE.JS · JAVASCRIPT · HTTP · FS · CRYPTO</sub>
+<br/><br/>
+<sub>STATUS / IN DEVELOPMENT</sub>
+</td>
+</tr>
 </table>
+<br/>
+<p align="center"><sub>BUILT WITH CURIOSITY. REFINED THROUGH CODE.</sub></p>
 
 <br/>
 
