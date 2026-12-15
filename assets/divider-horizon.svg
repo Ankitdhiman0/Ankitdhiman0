@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 24" width="1000" height="24" role="img" aria-label="Architectural section divider">
+  <defs>
+    <linearGradient id="divBeam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C8A96A" stop-opacity="0" />
+      <stop offset="50%" stop-color="#C8A96A" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#C8A96A" stop-opacity="0" />
+    </linearGradient>
+    <style>@keyframes glide {
+        0% { transform: translateX(-180px); opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { transform: translateX(1040px); opacity: 0; }
+      }
+      .pulse { animation: glide 6.8s cubic-bezier(0.16, 1, 0.3, 1) infinite; }
+      @media (prefers-reduced-motion: reduce) { .pulse { animation: none; opacity: 0.4; } }</style>
+  </defs>
+  <line x1="0" y1="12" x2="1000" y2="12" stroke="#232327" stroke-width="1" />
+  <rect x="0" y="11" width="180" height="2" fill="url(#divBeam)" class="pulse" />
+  <circle cx="500" cy="12" r="2.2" fill="#C8A96A" />
+</svg>

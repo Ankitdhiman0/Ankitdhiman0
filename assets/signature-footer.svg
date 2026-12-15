@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 108" width="1000" height="108" role="img" aria-label="Building, Learning, Shipping — Ankit Dhiman">
+  <defs>
+    <style>
+      .serif { font-family: Georgia, "Times New Roman", serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+      @keyframes softBreathe {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      .breathe { animation: softBreathe 5.4s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) { .breathe { animation: none; opacity: 0.85; } }
+    </style>
+  </defs>
+  <rect width="1000" height="108" rx="8" fill="#050505" stroke="#232327" />
+  <line x1="280" y1="26" x2="720" y2="26" stroke="#7D6A43" stroke-width="1" opacity="0.55" />
+  <text x="500" y="58" text-anchor="middle" fill="#F5F3EE" font-size="17" letter-spacing="6" class="serif breathe">BUILDING  ·  LEARNING  ·  SHIPPING</text>
+  <text x="500" y="84" text-anchor="middle" fill="#9B968C" font-size="10.5" letter-spacing="2.4" class="mono">© ANKIT DHIMAN  ·  2026</text>
+</svg>

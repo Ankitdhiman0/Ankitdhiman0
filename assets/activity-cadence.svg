@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" width="1000" height="200" role="img" aria-label="Ankit Dhiman Engineering Cadence">
+  <defs>
+    <linearGradient id="areaFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8A96A" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#C8A96A" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="scanLine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8A96A" stop-opacity="0" />
+      <stop offset="50%" stop-color="#C8A96A" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#C8A96A" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+      @keyframes traceWave {
+        0% { stroke-dashoffset: 1120; }
+        55% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes scanPulse {
+        0% { transform: translateX(48px); opacity: 0; }
+        15% { opacity: 0.7; }
+        85% { opacity: 0.7; }
+        100% { transform: translateX(952px); opacity: 0; }
+      }
+      .wave-stroke { stroke-dasharray: 1120; animation: traceWave 8s cubic-bezier(0.16, 1, 0.3, 1) infinite; }
+      .scan { animation: scanPulse 8s linear infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .wave-stroke, .scan { animation: none; stroke-dashoffset: 0; opacity: 0.5; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1000" height="200" rx="8" fill="#0C0C0E" stroke="#232327" />
+  <line x1="48" y1="40" x2="952" y2="40" stroke="#232327" stroke-width="1" opacity="0.65" />
+  <line x1="48" y1="80" x2="952" y2="80" stroke="#232327" stroke-width="1" opacity="0.65" />
+  <line x1="48" y1="120" x2="952" y2="120" stroke="#232327" stroke-width="1" opacity="0.65" />
+  <line x1="48" y1="160" x2="952" y2="160" stroke="#232327" stroke-width="1" opacity="0.65" />
+
+  <path d="M48 148 C110 140, 145 96, 205 112 C265 128, 305 64, 370 78 C435 92, 472 132, 535 102 C598 72, 648 48, 712 68 C776 88, 820 116, 878 82 C912 62, 932 56, 952 60 L952 160 L48 160 Z" fill="url(#areaFill)" />
+  <path d="M48 148 C110 140, 145 96, 205 112 C265 128, 305 64, 370 78 C435 92, 472 132, 535 102 C598 72, 648 48, 712 68 C776 88, 820 116, 878 82 C912 62, 932 56, 952 60" fill="none" stroke="#C8A96A" stroke-width="1.75" class="wave-stroke" />
+
+  <rect x="0" y="34" width="1.5" height="130" fill="url(#scanLine)" class="scan" />
+
+  <text x="48" y="28" fill="#9B968C" font-size="10" letter-spacing="2.5" class="mono">CONTRIBUTION CADENCE  ·  ANKITDHIMAN0</text>
+  <text x="952" y="28" text-anchor="end" fill="#C8A96A" font-size="10" letter-spacing="2" class="mono">CONTINUOUS DELIVERY</text>
+  <text x="48" y="182" fill="#9B968C" font-size="9.5" letter-spacing="1.8" class="mono">MONOCHROME SIGNAL  ·  ZERO NOISE</text>
+  <text x="952" y="182" text-anchor="end" fill="#9B968C" font-size="9.5" letter-spacing="1.8" class="mono">2026</text>
+</svg>
