@@ -1,183 +1,202 @@
-<!-- Ankit Dhiman — Editorial GitHub Profile (Graphite & Platinum / architectural-sweep) -->
-<!-- Commit the 4 exported SVG files into ./assets/ inside your Ankitdhiman0/Ankitdhiman0 repository -->
+&#x20;\<!-- ANKIT DHIMAN — GRAPHITE & PLATINUM / ARCHITECTURAL SWEEP -->
 
-<div align="center">
-  <img src="./assets/hero-monolith.svg" alt="Ankit Dhiman — Full Stack Developer" width="100%" />
-</div>
+\<div align="center">
+&#x20; \<img src="./assets/hero-monolith.svg" alt="Ankit Dhiman — Full Stack Developer" width="100%" />
+\</div>
 
-<br/>
+\<div align="center">
+&#x20; \<sub>
+&#x20;   \<a href="[https://github.com/Ankitdhiman0](https://github.com/Ankitdhiman0)">GITHUB\</a>
+&#x20;   \&nbsp;\&nbsp;·\&nbsp;\&nbsp;
+&#x20;   \<a href="[https://instagram.com/h_i_n_n_d_u](https://instagram.com/h_i_n_n_d_u)">INSTAGRAM\</a>
+&#x20;   \&nbsp;\&nbsp;·\&nbsp;\&nbsp;
+&#x20;   \<a href="[https://x.com/AnkitDhiman001](https://x.com/AnkitDhiman001)">X / TWITTER\</a>
+&#x20; \</sub>
+\</div>
 
-<div align="center">
-  <sub><a href="https://github.com/Ankitdhiman0"><strong>GitHub</strong></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://instagram.com/h_i_n_n_d_u"><strong>Instagram</strong></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://x.com/AnkitDhiman001"><strong>X</strong></a></sub>
-</div>
+\<br/>
 
-<br/>
+\<div align="center">
+&#x20; \<img src="./assets/divider-horizon.svg" width="100%" alt="" />
+\</div>
 
-<div align="center">
-  <img src="./assets/divider-horizon.svg" alt="" width="100%" />
-</div>
+\<br/>
 
-<br/>
+## 01 / SELECTED WORKS
 
-### 01. Selected Works
+\<sub>INDEPENDENT PROJECTS · ENGINEERING · EXPERIMENTATION\</sub>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-<br/>
+\<br/>
 
-<sub>01 · AI IMAGE ENHANCEMENT</sub>
+\<sub>01 — AI / IMAGE PROCESSING\</sub>
 
 ### NeuralPix
 
-Image enhancement and high-resolution upscaling platform built for clean media workflows.
+An AI-powered image enhancement platform focused on high-resolution image processing and efficient media workflows.
 
-- 2x / 4x upscaling pipeline
-- Cloudflare Workers edge execution
-- Cloudinary media integration
-- End-to-end image processing workflow
+**CORE CAPABILITIES**
 
-<br/>
+- 2× / 4× image upscaling
+- Cloudflare Workers edge processing
+- Cloudinary media pipeline
+- Automated image enhancement workflow
 
-<sub>React · Node · MongoDB · Cloudflare</sub>
+\<br/>
 
-<br/>
+\<sub>REACT · NODE.JS · MONGODB · CLOUDFLARE\</sub>
 
-</td>
-<td width="50%" valign="top">
+\<br/>
+\</td>
+\<td width="50%" valign="top">
 
-<br/>
+\<br/>
 
-<sub>02 · E-COMMERCE</sub>
+\<sub>02 — E-COMMERCE / FULL STACK\</sub>
 
 ### ShopEase
 
-Full-stack commerce platform engineered with secure account verification and catalog governance.
+A full-stack commerce platform featuring account verification, product management and persistent shopping experiences.
 
-- JWT authentication architecture
-- OTP verification workflow
-- Persistent cart and wishlist state
+**CORE CAPABILITIES**
+
+- JWT-based authentication
+- OTP verification system
+- Persistent cart and wishlist
 - Role-based access control
-- End-to-end product management
+- Product management workflow
 
-<br/>
+\<br/>
 
-<sub>React · Express · MongoDB · Tailwind</sub>
+\<sub>REACT · EXPRESS · MONGODB · TAILWIND\</sub>
 
-<br/>
+\<br/>
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+\<br/>
 
-<br/>
-
-<sub>03 · AUTHENTICATION SYSTEM</sub>
+\<sub>03 — SECURITY / AUTHENTICATION\</sub>
 
 ### Intellix
 
-Hardened identity and session workflow centered on stateless rotation and HTTP-only isolation.
+An authentication system designed around secure token handling, session isolation and structured identity workflows.
+
+**CORE CAPABILITIES**
 
 - Access and refresh token lifecycle
-- HTTP-only cookie session storage
+- HTTP-only cookie storage
 - Automated token management
 - Structured authentication flows
 
-<br/>
+\<br/>
 
-<sub>React · Node · Express · MongoDB</sub>
+\<sub>REACT · NODE.JS · EXPRESS · MONGODB\</sub>
 
-<br/>
+\<br/>
+\</td>
+\<td width="50%" valign="top">
 
-</td>
-<td width="50%" valign="top">
+\<br/>
 
-<br/>
-
-<sub>04 · DEVICE COMPARISON</sub>
+\<sub>04 — DATA / COMPARISON\</sub>
 
 ### Device Compare
 
-Smartphone and laptop specification comparison platform designed for fast side-by-side clarity.
+A device specification comparison platform built to make researching smartphones and laptops straightforward.
 
-- Instant device search indexing
-- Side-by-side specification comparison
-- Responsive editorial interface
-- Full-stack architecture
+**CORE CAPABILITIES**
 
-<br/>
+- Instant device search
+- Side-by-side specifications
+- Responsive comparison interface
+- Full-stack application architecture
 
-<sub>React · Node · MongoDB · Tailwind</sub>
+\<br/>
 
-<br/>
+\<sub>REACT · NODE.JS · MONGODB · TAILWIND\</sub>
 
-</td>
-</tr>
-</table>
+\<br/>
+\</td>
+\</tr>
+\</table>
 
-<br/>
+\<br/>
 
-<div align="center">
-  <img src="./assets/divider-horizon.svg" alt="" width="100%" />
-</div>
+\<div align="center">
+&#x20; \<img src="./assets/divider-horizon.svg" width="100%" alt="" />
+\</div>
 
-<br/>
+\<br/>
 
-### 02. Technical Architecture
+## 02 / TECHNICAL ARCHITECTURE
 
-| Discipline | Stack & Tooling |
-| :--- | :--- |
-| **Frontend** | React · JavaScript · HTML · CSS · Vite |
-| **Backend** | Node.js · Express.js · REST APIs |
-| **Database** | MongoDB |
-| **Styling** | Tailwind CSS · Bootstrap |
-| **Animation** | GSAP · Three.js |
-| **Infrastructure** | Docker · Linux · Cloudflare |
-| **Tools** | Git · GitHub · Postman · Figma · Photoshop |
+\<sub>LANGUAGES · FRAMEWORKS · INFRASTRUCTURE · TOOLING\</sub>
 
-<br/>
+\<table> \<tr> \<td width="26%">\<strong>01 / FRONTEND\</strong>\</td> \<td>React.js · JavaScript · HTML5 · CSS3 · Vite\</td> \</tr> \<tr> \<td>\<strong>02 / BACKEND\</strong>\</td> \<td>Node.js · Express.js · REST APIs\</td> \</tr> \<tr> \<td>\<strong>03 / DATABASE\</strong>\</td> \<td>MongoDB\</td> \</tr> \<tr> \<td>\<strong>04 / STYLING\</strong>\</td> \<td>Tailwind CSS · Bootstrap\</td> \</tr> \<tr> \<td>\<strong>05 / MOTION & 3D\</strong>\</td> \<td>GSAP · Three.js\</td> \</tr> \<tr> \<td>\<strong>06 / INFRASTRUCTURE\</strong>\</td> \<td>Docker · Linux · Cloudflare\</td> \</tr> \<tr> \<td>\<strong>07 / TOOLING\</strong>\</td> \<td>Git · GitHub · Postman · Figma · Photoshop\</td> \</tr> \</table>
 
-### 03. Currently Exploring
+\<br/>
 
-<p>Advanced React&nbsp;&nbsp;·&nbsp;&nbsp;Docker&nbsp;&nbsp;·&nbsp;&nbsp;System Design&nbsp;&nbsp;·&nbsp;&nbsp;GSAP&nbsp;&nbsp;·&nbsp;&nbsp;Three.js&nbsp;&nbsp;·&nbsp;&nbsp;Backend Architecture</p>
+\<div align="center">
+&#x20; \<img src="./assets/divider-horizon.svg" width="100%" alt="" />
+\</div>
 
-<br/>
+\<br/>
 
-<div align="center">
-  <img src="./assets/divider-horizon.svg" alt="" width="100%" />
-</div>
+## 03 / CURRENTLY EXPLORING
 
-<br/>
+\<div align="center">
 
-### 04. GitHub Cadence
+**ADVANCED REACT**   ·   **DOCKER**   ·   **SYSTEM DESIGN**
 
-<div align="center">
-  <img src="./assets/activity-cadence.svg" alt="Contribution Cadence" width="100%" />
-</div>
+**GSAP**   ·   **THREE.JS**   ·   **BACKEND ARCHITECTURE**
 
-<br/>
+\</div>
 
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ankitdhiman0&show_icons=true&hide_border=true&bg_color=0A0B0D&title_color=F4F6F8&text_color=8F96A3&icon_color=D6DBE3" alt="GitHub Statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankitdhiman0&layout=compact&hide_border=true&bg_color=0A0B0D&title_color=F4F6F8&text_color=8F96A3" alt="Top Languages" />
-</div>
+\<br/>
 
-<br/>
+\<div align="center">
+&#x20; \<img src="./assets/divider-horizon.svg" width="100%" alt="" />
+\</div>
 
-<div align="center">
-  <img width="78%" src="https://github-readme-streak-stats.herokuapp.com/?user=Ankitdhiman0&theme=transparent&hide_border=true&ring=D6DBE3&fire=F4F6F8&currStreakLabel=8F96A3&sideLabels=8F96A3&dates=8F96A3" alt="Contribution Streak" />
-</div>
+\<br/>
 
-<br/>
+## 04 / GITHUB CADENCE
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ankitdhiman0&bg_color=0A0B0D&color=8F96A3&line=D6DBE3&point=F4F6F8&area=true&hide_border=true" width="100%" alt="Activity Graph" />
-</div>
+\<sub>CONSISTENCY · CONTRIBUTIONS · DEVELOPMENT ACTIVITY\</sub>
 
-<br/>
+\<br/>
 
-<div align="center">
-  <img src="./assets/signature-footer.svg" alt="Building · Learning · Shipping — Ankit Dhiman" width="100%" />
-</div>
+\<div align="center">   \<img src="./assets/activity-cadence.svg" width="100%" alt="GitHub contribution cadence" /> \</div>
+
+\<br/>
+
+\<div align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Ankitdhiman0&show_icons=true&hide_border=true&bg_color=0A0B0D&title_color=F4F6F8&text_color=8F96A3&icon_color=D6DBE3&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Ankitdhiman0\&show_icons=true\&hide_border=true\&bg_color=0A0B0D\&title_color=F4F6F8\&text_color=8F96A3\&icon_color=D6DBE3\&rank_icon=github)" alt="GitHub statistics" />
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ankitdhiman0&layout=compact&hide_border=true&bg_color=0A0B0D&title_color=F4F6F8&text_color=8F96A3](https://github-readme-stats.vercel.app/api/top-langs/?username=Ankitdhiman0\&layout=compact\&hide_border=true\&bg_color=0A0B0D\&title_color=F4F6F8\&text_color=8F96A3)" alt="Most used languages" />
+\</div>
+
+\<br/>
+
+\<div align="center">   \<img width="80%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Ankitdhiman0&theme=transparent&hide_border=true&ring=D6DBE3&fire=F4F6F8&currStreakLabel=8F96A3&sideLabels=8F96A3&dates=8F96A3](https://github-readme-streak-stats.herokuapp.com/?user=Ankitdhiman0\&theme=transparent\&hide_border=true\&ring=D6DBE3\&fire=F4F6F8\&currStreakLabel=8F96A3\&sideLabels=8F96A3\&dates=8F96A3)" alt="GitHub contribution streak" /> \</div>
+
+\<br/>
+
+\<div align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Ankitdhiman0&bg_color=0A0B0D&color=8F96A3&line=D6DBE3&point=F4F6F8&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Ankitdhiman0\&bg_color=0A0B0D\&color=8F96A3\&line=D6DBE3\&point=F4F6F8\&area=true\&hide_border=true)" width="100%" alt="GitHub activity graph" /> \</div>
+
+\<br/>
+
+\<div align="center">
+&#x20; \<img src="./assets/divider-horizon.svg" width="100%" alt="" />
+\</div>
+
+\<br/>
+
+\<div align="center">
+&#x20; \<img src="./assets/signature-footer.svg" width="100%" alt="Building · Learning · Shipping — Ankit Dhiman" />
+\</div>
