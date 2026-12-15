@@ -25,64 +25,129 @@
 <br/>
 
 <h2 align="center">SELECTED WORKS</h2>
-<p align="center"><sub>ENGINEERING IDEAS INTO DIGITAL PRODUCTS.</sub></p>
+<p align="center">
+  <sub>06 PROJECTS / IDEAS · ENGINEERING · EXECUTION</sub>
+</p>
 
 <br/>
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <sub>01 / AI IMAGE ENHANCEMENT</sub>
-      <h3>NeuralPix</h3>
-      An image enhancement platform with an AI-powered upscaling workflow.
+    <td colspan="2" valign="top">
+      <sub>01 / AI · IMAGE PROCESSING · FULL STACK</sub>
+      <h2>NeuralPix</h2>
+      An AI-powered image enhancement platform built around an image upload, processing and delivery workflow.
 
       <br/><br/>
-      <strong>FEATURES</strong>
-      - 2× / 4× image upscaling
-      - Cloudflare Workers processing
-      - Cloudinary image management
-      - Image upload and enhancement workflow
-
-      <br/>
-      <sub>REACT · NODE.JS · MONGODB · CLOUDFLARE</sub>
+      <strong>KEY FEATURES</strong>
+      <ul>
+        <li>2× and 4× image upscaling</li>
+        <li>Cloudflare Workers-powered processing</li>
+        <li>Cloudinary image storage and management</li>
+        <li>Authentication and usage limits</li>
+      </ul>
+      <sub>REACT · VITE · NODE.JS · EXPRESS · MONGODB · CLOUDINARY · CLOUDFLARE</sub>
+      <br/><br/>
+      <a href="https://neuralpix.netlify.app/">LIVE PROJECT ↗</a>
     </td>
+
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <sub>02 / E-COMMERCE</sub>
       <h3>ShopEase</h3>
-      A full-stack shopping platform with account verification and product management.
+      A full-stack shopping platform with user authentication and product management.
 
       <br/><br/>
       <strong>FEATURES</strong>
-      - JWT authentication
-      - OTP verification
-      - Persistent cart and wishlist
-      - Role-based access control
-      - Product management
-
-      <br/>
+      <ul>
+        <li>JWT authentication</li>
+        <li>OTP verification</li>
+        <li>Persistent cart and wishlist</li>
+        <li>Role-based access control</li>
+        <li>Product management</li>
+      </ul>
       <sub>REACT · EXPRESS · MONGODB · TAILWIND</sub>
+    </td>
+    <td width="50%" valign="top">
+      <sub>03 / DEVICE DISCOVERY</sub>
+      <h3>Device Compare</h3>
+      A platform for exploring and comparing smartphone and laptop specifications.
+
+      <br/><br/>
+      <strong>FEATURES</strong>
+      <ul>
+        <li>Instant device search</li>
+        <li>Side-by-side comparison</li>
+        <li>Detailed specifications</li>
+        <li>Responsive interface</li>
+      </ul>
+      <sub>REACT · NODE.JS · MONGODB · TAILWIND</sub>
+    </td>
+
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>04 / PERSONAL BRAND · WEB DESIGN</sub>
+      <h3>Developer Portfolio</h3>
+      A personal portfolio showcasing my development work through an interactive, motion-focused interface.
+
+      <br/><br/>
+      <strong>FEATURES</strong>
+      <ul>
+        <li>GSAP-powered animations</li>
+        <li>Smooth scrolling and transitions</li>
+        <li>Custom cursor interactions</li>
+        <li>Responsive project showcase</li>
+      </ul>
+      <sub>REACT · GSAP · TAILWIND · LENIS · FIGMA</sub>
+      <br/><br/>
+      <a href="https://ankitt.is-a.dev/">VISIT PORTFOLIO ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <sub>05 / DEVELOPER TOOLING</sub>
+      <h3>GitHub Profile Design Studio</h3>
+      A browser-based tool for designing and generating customized GitHub profile READMEs.
+
+      <br/><br/>
+      <strong>FEATURES</strong>
+      <ul>
+        <li>Live README preview</li>
+        <li>Markdown generation</li>
+        <li>Custom SVG generators</li>
+        <li>Multiple themes and animation profiles</li>
+      </ul>
+      <sub>REACT 19 · TYPESCRIPT · VITE · TAILWIND CSS 4 · MOTION</sub>
     </td>
 
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <sub>03 / DEVICE COMPARISON</sub>
-      <h3>Device Compare</h3>
-      A comparison platform for exploring smartphone and laptop specifications side by side.
+      <sub>06 / NODE.JS · SYSTEM ENGINEERING</sub>
+      <h3>OQTRA</h3>
+      An experimental Node.js project exploring the fundamentals of building a lightweight HTTP framework from scratch.
 
       <br/><br/>
-      <strong>FEATURES</strong>
-      - Instant device search
-      - Side-by-side specification comparison
-      - Responsive interface
-      - Full-stack architecture
-
-      <br/>
-      <sub>REACT · NODE.JS · MONGODB · TAILWIND</sub>
+      <strong>PROJECT DIRECTION</strong>
+      <ul>
+        <li>Custom HTTP server architecture</li>
+        <li>Exploring Node.js core modules</li>
+        <li>Building routing and request handling</li>
+        <li>Understanding framework internals</li>
+      </ul>
+      <sub>NODE.JS · JAVASCRIPT · HTTP · FS · CRYPTO</sub>
+      <br/><br/>
+      <sub>STATUS: IN DEVELOPMENT</sub>
     </td>
 
   </tr>
 </table>
+
+<br/>
+
+<p align="center">
+  <sub>BUILT WITH CURIOSITY. REFINED THROUGH CODE.</sub>
+</p>
 
 <br/>
 
