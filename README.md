@@ -54,7 +54,9 @@ Persistent cart and wishlist<br/>
 Role-based access control<br/>
 Product management
 <br/><br/>
+<a href="https://shop-ease-project.netlify.app/shop-ease/login">EXPLORE PROJECT ↗</a>
 <sub>REACT · EXPRESS · MONGODB · TAILWIND</sub>
+
 </td>
 </tr>
 <tr>
@@ -69,6 +71,7 @@ Side-by-side comparisons<br/>
 Detailed specifications<br/>
 Responsive interface
 <br/><br/>
+<a href="https://device-comparison.netlify.app/">EXPLORE PROJECT ↗</a>
 <sub>REACT · NODE.JS · MONGODB · TAILWIND</sub>
 </td>
 <td width="50%" valign="top">
@@ -86,23 +89,6 @@ Interactive navigation
 <sub>REACT · GSAP · LENIS · TAILWIND · FIGMA</sub>
 <br/><br/>
 <a href="https://ankitt.is-a.dev/">VISIT WEBSITE ↗</a>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<sub>05 / NODE.JS · SYSTEM ENGINEERING</sub>
-<h3>OQTRA</h3>
-An experimental project to build a lightweight HTTP framework from scratch using native Node.js capabilities.
-<br/><br/>
-<strong>EXPLORING</strong><br/>
-Custom HTTP server architecture<br/>
-Routing and request handling<br/>
-Node.js core modules<br/>
-Framework internals
-<br/><br/>
-<sub>NODE.JS · JAVASCRIPT · HTTP · FS · CRYPTO</sub>
-<br/><br/>
-<sub>STATUS / IN DEVELOPMENT</sub>
 </td>
 </tr>
 </table>
