@@ -9,9 +9,7 @@
   &nbsp; / &nbsp;
   <a href="https://github.com/Ankitdhiman0">GITHUB</a>
   &nbsp; / &nbsp;
-  <a href="https://instagram.com/h_i_n_n_d_u">INSTAGRAM</a>
-  &nbsp; / &nbsp;
-  <a href="https://x.com/AnkitDhiman001">X</a>
+  <a href="https://instagram.com/ankitt.io">INSTAGRAM</a>
   <br/><br/>
   <sub>FULL-STACK DEVELOPER &nbsp; · &nbsp; HARYANA, INDIA</sub>
 </div>
