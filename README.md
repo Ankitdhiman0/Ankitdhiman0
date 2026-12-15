@@ -215,6 +215,10 @@
 <br/>
 
 <div align="center">
+  <img src="./assets/activity-cadence.svg" width="100%" alt=""/>
+</div>
+
+<div align="center">
   <img src="./assets/divider-horizon.svg" width="100%" alt=""/>
 </div>
 
